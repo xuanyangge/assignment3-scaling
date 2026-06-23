@@ -6,7 +6,7 @@ Coding assignments are mostly written by hand, with the exception of some boiler
 
 **Status for this assignment:** Plan is laid out, but the actual scaling law is not verified due to B200 constraints.
 
-Please **do not** use this repo to copy/paste assignment solutions. If you're interested in discussing the assignment, or AI in general, feel free to reach out at xuanyangge@gmail.com.
+Please **do not** use this repo to copy/paste assignment solutions. If you're interested in discussing the assignment, or AI in general, feel free to reach out at virtualmorale@gmail.com.
 
 For a full description of the assignment, see the assignment handout at
 [cs336_assignment3_scaling.pdf](./cs336_assignment3_scaling.pdf).
