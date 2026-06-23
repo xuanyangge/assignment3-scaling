@@ -1,3 +1,13 @@
+import os
+import pathlib
+
+# Modal runs the heavy work on Linux and streams results (which contain PosixPath
+# fields) back to this local driver. On Windows, unpickling a PosixPath raises
+# NotImplementedError. Map it to WindowsPath so the .map() results deserialize.
+# Guarded by os.name so the Linux worker containers are never affected.
+if os.name == "nt":
+    pathlib.PosixPath = pathlib.WindowsPath
+
 from cs336_scaling.modal_utils import MODAL_SECRETS, VOLUME_MOUNTS, app, build_image
 from cs336_scaling.tokenized_data import (
     DCLMData,

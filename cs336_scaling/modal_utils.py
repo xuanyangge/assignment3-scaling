@@ -23,7 +23,7 @@ def build_image(
         image = image.apt_install("curl").run_commands(
             "curl -fsSL https://tailscale.com/install.sh | sh"
         )
-    image = image.uv_sync()
+    image = image.uv_sync(extras=["server"])
     if include_tests:
         image = image.add_local_dir("tests", remote_path="/root/tests")
     if include_tailscale:
